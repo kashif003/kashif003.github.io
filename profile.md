@@ -183,6 +183,11 @@ An English grammar and spell checker that runs entirely in the browser, so the t
 
 Online study rooms for up to 5 people: anyone can create a room and share the link (after agreeing to the rules and privacy notice). Video, audio, screen sharing, chat, full screen, floating a single person's video, and a glow on whoever is speaking. Tabs for Lumi Focus, Notes, Board and Polish: the Focus timer can run for everyone together or alone, and Notes and the Board can be personal or shared live with the room. The creator is the host and can let people in one by one (with a knock sound), lock the room, mute or remove someone, and end it, or hand the host role to someone else when leaving. Video and sound go directly between the participants (WebRTC); nothing is recorded or stored.
 
+### Lumi Share
+**https://kashifriyaz.com/tools/share**
+
+A live code pad and direct file sending. Live pad: everyone with the link edits the same code or text at the same time, with their cursor and name, in 25 languages plus plain text, Markdown and JSON; JavaScript and Python run right in the browser (Python through Pyodide), with Markdown and HTML preview, JSON formatting, a chat and download. Send files: open the link (or scan its QR code) on two devices and files or text go directly between the browsers, up to 2 GB, with nothing uploaded or stored. The same pad is a Code tab in Lumi Rooms.
+
 ### PDF Smith
 **https://kashifriyaz.com/tools/pdf**
 
